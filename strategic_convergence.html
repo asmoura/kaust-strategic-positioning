@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Convergence</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background: #1B4F72;
+            font-family: 'Montserrat', sans-serif;
+            padding: 50px 60px;
+        }
+        .slide-title {
+            font-size: 48px;
+            font-weight: 700;
+            color: #D4AF37;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .pillars-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            height: 420px;
+            margin-bottom: 30px;
+        }
+        .pillar {
+            display: flex;
+            flex-direction: column;
+            padding: 25px 20px;
+            position: relative;
+        }
+        .pillar-left {
+            background: linear-gradient(180deg, rgba(0, 139, 139, 0.2) 0%, rgba(0, 139, 139, 0.05) 100%);
+            border-top: 4px solid #008B8B;
+        }
+        .pillar-center {
+            background: linear-gradient(180deg, rgba(212, 175, 55, 0.15) 0%, rgba(0, 139, 139, 0.15) 100%);
+            border-top: 4px solid #D4AF37;
+            border-bottom: 4px solid #008B8B;
+        }
+        .pillar-right {
+            background: linear-gradient(180deg, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0.05) 100%);
+            border-top: 4px solid #D4AF37;
+        }
+        .pillar-header {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-align: center;
+            line-height: 1.2;
+        }
+        .pillar-left .pillar-header {
+            color: #008B8B;
+        }
+        .pillar-center .pillar-header {
+            color: #D4AF37;
+        }
+        .pillar-right .pillar-header {
+            color: #D4AF37;
+        }
+        .pillar-subheader {
+            font-size: 18px;
+            font-weight: 600;
+            color: #FFFFFF;
+            text-align: center;
+            margin-bottom: 18px;
+            opacity: 0.9;
+        }
+        .pillar-content {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex: 1;
+        }
+        .pillar-item {
+            font-size: 16px;
+            color: #FFFFFF;
+            line-height: 1.4;
+            padding-left: 20px;
+            position: relative;
+        }
+        .pillar-item:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .pillar-left .pillar-item:before {
+            color: #008B8B;
+        }
+        .pillar-center .pillar-item:before {
+            color: #D4AF37;
+        }
+        .pillar-right .pillar-item:before {
+            color: #D4AF37;
+        }
+        .center-highlight {
+            font-size: 17px;
+            font-weight: 600;
+            color: #FFFFFF;
+            text-align: center;
+            line-height: 1.5;
+            padding: 0 10px;
+        }
+        .synergy-section {
+            background: linear-gradient(90deg, rgba(0, 139, 139, 0.15) 0%, rgba(212, 175, 55, 0.15) 100%);
+            padding: 20px 30px;
+            border-top: 3px solid #D4AF37;
+            border-bottom: 3px solid #008B8B;
+        }
+        .synergy-label {
+            font-size: 20px;
+            font-weight: 700;
+            color: #D4AF37;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .synergy-text {
+            font-size: 18px;
+            color: #FFFFFF;
+            line-height: 1.5;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-title">KAUST at the Intersection of Technical Infrastructure and Digital Policy</div>
+        
+        <div class="pillars-container">
+            <div class="pillar pillar-left">
+                <div class="pillar-header">Technical Infrastructure</div>
+                <div class="pillar-subheader">GNA-G Leadership</div>
+                <div class="pillar-content">
+                    <div class="pillar-item">Network architecture design and standards</div>
+                    <div class="pillar-item">Bandwidth coordination across continents</div>
+                    <div class="pillar-item">Infrastructure best practices and technical specifications</div>
+                    <div class="pillar-item">Data movement capabilities for research</div>
+                    <div class="pillar-item">Advanced intelligent network development</div>
+                </div>
+            </div>
+            
+            <div class="pillar pillar-center">
+                <div class="pillar-header">KAUST's Unique Position</div>
+                <div class="pillar-content">
+                    <div class="center-highlight">
+                        <i class="fas fa-star" style="color: #D4AF37; margin-right: 8px;"></i>
+                        Only Middle Eastern institution on GNA-G Leadership Team
+                    </div>
+                    <div class="center-highlight">
+                        <i class="fas fa-map-marker-alt" style="color: #008B8B; margin-right: 8px;"></i>
+                        Operating in Saudi Arabia during historic IGF 2024 hosting
+                    </div>
+                    <div class="center-highlight">
+                        <i class="fas fa-bridge" style="color: #D4AF37; margin-right: 8px;"></i>
+                        Bridge between global best practices and regional implementation
+                    </div>
+                    <div class="center-highlight">
+                        <i class="fas fa-exchange-alt" style="color: #008B8B; margin-right: 8px;"></i>
+                        Dual influence on internet development and governance
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pillar pillar-right">
+                <div class="pillar-header">Digital Policy</div>
+                <div class="pillar-subheader">IGF Context</div>
+                <div class="pillar-content">
+                    <div class="pillar-item">Multistakeholder governance models</div>
+                    <div class="pillar-item">AI governance frameworks and ethics</div>
+                    <div class="pillar-item">Data governance and cross-border flows</div>
+                    <div class="pillar-item">Digital cooperation and WSIS+20</div>
+                    <div class="pillar-item">Internet governance standards and policy</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="synergy-section">
+            <div class="synergy-label">Synergistic Benefits</div>
+            <div class="synergy-text">
+                Enhanced credibility in both technical and policy spheres • Comprehensive understanding of digital ecosystem • Ability to translate technical capabilities into policy insights • Platform for thought leadership across both domains
+            </div>
+        </div>
+    </div>
+</body>
+</html>

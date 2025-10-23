@@ -1,0 +1,108 @@
+{
+  "project_info": {
+    "title": "Title Slide",
+    "created": 1761156297.0207715,
+    "last_updated": 1761156468.5001795,
+    "total_slides": 12
+  },
+  "slides": {
+    "title": "edited",
+    "executive_summary": "edited",
+    "understanding_gnag": "edited",
+    "kaust_gnag_leadership": "edited",
+    "igf2024_milestone": "edited",
+    "saudi_participation": "edited",
+    "strategic_convergence": "edited",
+    "strategic_benefits": "edited",
+    "vision2030_alignment": "edited",
+    "future_outlook": "edited",
+    "conclusion": "edited",
+    "thank_you": "edited"
+  },
+  "outline": [
+    {
+      "id": "title",
+      "title": "Title Slide",
+      "summary": "Main title highlighting KAUST's strategic positioning in global digital infrastructure and governance, with subtitle emphasizing Middle East leadership",
+      "image_plan": "/home/ubuntu/kaust_presentation/images/global_network.jpg - Digital earth with global network connections showing worldwide connectivity",
+      "slide_template_key": ""
+    },
+    {
+      "id": "executive_summary",
+      "title": "Executive Summary",
+      "summary": "Five strategic pillars: unique regional leadership on GNA-G, strategic convergence of infrastructure and policy, historic IGF 2024 context, Vision 2030 alignment, and multidimensional benefits",
+      "image_plan": "/home/ubuntu/kaust_presentation/images/world_map_network.jpg - World map with network connections",
+      "slide_template_key": ""
+    },
+    {
+      "id": "understanding_gnag",
+      "title": "Understanding GNA-G",
+      "summary": "GNA-G mission to support global research networking, core functions including network architecture and best practices, guiding principles of Dependency, Democracy, and Diversity, and global impact",
+      "image_plan": "/home/ubuntu/kaust_presentation/images/data_center.jpg - Data center infrastructure showing advanced networking equipment",
+      "slide_template_key": ""
+    },
+    {
+      "id": "kaust_gnag_leadership",
+      "title": "KAUST's Leadership in GNA-G",
+      "summary": "Alex Moura's role on Leadership Team until 2026, KAUST as only Middle Eastern institution among elite global partners, strategic benefits, and national impact",
+      "image_plan": "No suitable image available - need to search for partnership/collaboration imagery",
+      "slide_template_key": ""
+    },
+    {
+      "id": "igf2024_milestone",
+      "title": "IGF 2024 Riyadh - Historic Milestone",
+      "summary": "First Middle East IGF hosting, event scale with 10,000+ participants from 160+ countries, theme of multistakeholder digital future, Saudi leadership through MCIT, and strategic significance",
+      "image_plan": "/home/ubuntu/kaust_presentation/images/saudi_tech.jpg - Saudi Arabia technology and innovation landscape",
+      "slide_template_key": ""
+    },
+    {
+      "id": "saudi_participation",
+      "title": "Saudi Participation in IGF 2024",
+      "summary": "Three-column layout showing government entities (MCIT, CST, DGA, SDAIA), universities (King Khalid, Princess Nourah, Shaqra), and key themes, demonstrating whole-of-nation approach",
+      "image_plan": "/home/ubuntu/kaust_presentation/images/riyadh_skyline.jpg - Riyadh skyline showing modern development",
+      "slide_template_key": ""
+    },
+    {
+      "id": "strategic_convergence",
+      "title": "Strategic Convergence",
+      "summary": "Visual representation of KAUST at intersection of technical infrastructure (GNA-G) and digital policy (IGF), showing dual influence and synergistic benefits",
+      "image_plan": "No image needed - will use CSS layout to create visual diagram",
+      "slide_template_key": ""
+    },
+    {
+      "id": "strategic_benefits",
+      "title": "Strategic Benefits for KAUST",
+      "summary": "Comprehensive benefits matrix across five dimensions: Infrastructure, Partnerships, Knowledge, Visibility, and National Role, showing GNA-G and IGF context benefits",
+      "image_plan": "No image needed - table-based layout for benefits matrix",
+      "slide_template_key": ""
+    },
+    {
+      "id": "vision2030_alignment",
+      "title": "Alignment with Vision 2030",
+      "summary": "Six alignment areas: Digital Transformation, Knowledge Economy, International Cooperation, Technology Leadership, Capacity Building, and Complementary Ecosystem",
+      "image_plan": "No image needed - will integrate Saudi flag colors subtly in design",
+      "slide_template_key": ""
+    },
+    {
+      "id": "future_outlook",
+      "title": "Future Outlook",
+      "summary": "Six strategic opportunities: Leverage Networks, Capacity Building, Regional Leadership, Policy Influence, Innovation Showcase, and Ecosystem Development with call-to-action",
+      "image_plan": "No image needed - icon-based two-column grid layout",
+      "slide_template_key": ""
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "summary": "Five key messages: unique regional leadership, strategic convergence, Vision 2030 alignment, enhanced capabilities, and bridge role, with call to action for KAUST community",
+      "image_plan": "No image needed - prominent boxes for key conclusion statements",
+      "slide_template_key": ""
+    },
+    {
+      "id": "thank_you",
+      "title": "Thank You",
+      "summary": "Professional closing with Questions invitation, contact information placeholders, and tagline about shaping digital future through global leadership",
+      "image_plan": "No image needed - clean professional closing slide",
+      "slide_template_key": ""
+    }
+  ]
+}

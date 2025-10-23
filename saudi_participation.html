@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saudi Participation in IGF 2024</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background: #1B4F72;
+            font-family: 'Montserrat', sans-serif;
+            padding: 50px 70px;
+        }
+        .slide-title {
+            font-size: 48px;
+            font-weight: 700;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        .image-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        .image-container img {
+            width: 1100px;
+            height: 200px;
+            object-fit: contain;
+        }
+        .columns-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            margin-bottom: 25px;
+        }
+        .column {
+            display: flex;
+            flex-direction: column;
+        }
+        .column-header {
+            font-size: 22px;
+            font-weight: 700;
+            padding: 12px 20px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .column-header.gold {
+            background: rgba(212, 175, 55, 0.2);
+            color: #D4AF37;
+        }
+        .column-header.teal {
+            background: rgba(0, 139, 139, 0.2);
+            color: #008B8B;
+        }
+        .column-content {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .column-item {
+            font-size: 17px;
+            color: #FFFFFF;
+            line-height: 1.4;
+            padding-left: 20px;
+            position: relative;
+        }
+        .column-item:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #D4AF37;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .achievement-box {
+            background: rgba(0, 139, 139, 0.15);
+            padding: 15px 30px;
+            text-align: center;
+            border-top: 3px solid #008B8B;
+        }
+        .achievement-text {
+            font-size: 20px;
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+        .achievement-highlight {
+            color: #D4AF37;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-title">Whole-of-Nation Approach to Digital Governance</div>
+        
+        <div class="image-container">
+            <img src="/home/ubuntu/kaust_presentation/images/riyadh_skyline.jpg" alt="Riyadh Skyline">
+        </div>
+        
+        <div class="columns-container">
+            <div class="column">
+                <div class="column-header gold">Government Entities</div>
+                <div class="column-content">
+                    <div class="column-item">Ministry of Communications and Information Technology (MCIT) - Lead Organizer</div>
+                    <div class="column-item">Communications, Space and Technology Commission (CST)</div>
+                    <div class="column-item">Digital Government Authority (DGA)</div>
+                    <div class="column-item">Saudi Data and Artificial Intelligence Authority (SDAIA)</div>
+                </div>
+            </div>
+            
+            <div class="column">
+                <div class="column-header teal">Universities</div>
+                <div class="column-content">
+                    <div class="column-item">King Khalid University</div>
+                    <div class="column-item">Princess Nourah University</div>
+                    <div class="column-item">Shaqra University</div>
+                    <div class="column-item">KAUST (through regional context)</div>
+                </div>
+            </div>
+            
+            <div class="column">
+                <div class="column-header gold">Key Themes</div>
+                <div class="column-content">
+                    <div class="column-item">AI governance and ethics</div>
+                    <div class="column-item">Data flows and cross-border governance</div>
+                    <div class="column-item">Cybersecurity and critical infrastructure</div>
+                    <div class="column-item">Digital rights and inclusion</div>
+                    <div class="column-item">Multistakeholder governance models</div>
+                    <div class="column-item">Digital cooperation and WSIS+20</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="achievement-box">
+            <div class="achievement-text">
+                Notable Achievement: Saudi Arabia ranks <span class="achievement-highlight">4th globally</span> in IPv6 deployment with <span class="achievement-highlight">65%</span> adoption
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAUST's Strategic Positioning in Global Digital Infrastructure and Governance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            overflow: hidden;
+        }
+        .presentation-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .slide-frame {
+            width: 90vw;
+            height: calc(90vw * 9 / 16);
+            max-width: 1280px;
+            max-height: 720px;
+            border: 2px solid #333;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .controls {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        button {
+            background: #D4AF37;
+            color: #1B4F72;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            transition: all 0.3s;
+        }
+        button:hover {
+            background: #008B8B;
+            color: #fff;
+        }
+        button:disabled {
+            background: #555;
+            color: #999;
+            cursor: not-allowed;
+        }
+        .slide-counter {
+            font-size: 18px;
+            color: #D4AF37;
+            font-weight: 600;
+        }
+        .title-bar {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+        }
+        .title-bar h1 {
+            font-size: 24px;
+            color: #D4AF37;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .title-bar p {
+            font-size: 14px;
+            color: #008B8B;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="title-bar">
+        <h1>KAUST's Strategic Positioning in Global Digital Infrastructure and Governance</h1>
+        <p>GNA-G Leadership & IGF 2024 Riyadh</p>
+    </div>
+    
+    <div class="presentation-container">
+        <div class="slide-frame">
+            <iframe id="slideFrame" src="title.html"></iframe>
+        </div>
+        <div class="controls">
+            <button id="prevBtn" onclick="previousSlide()">← Previous</button>
+            <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">12</span></span>
+            <button id="nextBtn" onclick="nextSlide()">Next →</button>
+        </div>
+    </div>
+
+    <script>
+        const slides = [
+            'title.html',
+            'executive_summary.html',
+            'understanding_gnag.html',
+            'kaust_gnag_leadership.html',
+            'igf2024_milestone.html',
+            'saudi_participation.html',
+            'strategic_convergence.html',
+            'strategic_benefits.html',
+            'vision2030_alignment.html',
+            'future_outlook.html',
+            'conclusion.html',
+            'thank_you.html'
+        ];
+        
+        let currentIndex = 0;
+        
+        function updateSlide() {
+            document.getElementById('slideFrame').src = slides[currentIndex];
+            document.getElementById('currentSlide').textContent = currentIndex + 1;
+            document.getElementById('prevBtn').disabled = currentIndex === 0;
+            document.getElementById('nextBtn').disabled = currentIndex === slides.length - 1;
+        }
+        
+        function nextSlide() {
+            if (currentIndex < slides.length - 1) {
+                currentIndex++;
+                updateSlide();
+            }
+        }
+        
+        function previousSlide() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateSlide();
+            }
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                e.preventDefault();
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                previousSlide();
+            }
+        });
+        
+        // Initialize
+        updateSlide();
+    </script>
+</body>
+</html>
+
